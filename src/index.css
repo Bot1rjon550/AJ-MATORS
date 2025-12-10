@@ -2,123 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-* {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
-}
-
 body {
-	background-color: #2b2b2b;
+	background-color: grey;
+	width: 100%;
+	background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
 }
 
-/* navbar */
-.links a {
-	font-family: "Work Sans";
-	font-weight: 600;
-	font-style: SemiBold;
-	font-size: 16px;
-	leading-trim: NONE;
-	line-height: 140%;
-	letter-spacing: 0%;
-	text-align: center;
-}
-/* navbar */
-
-/* header */
-.hea-text h1 {
-	font-family: "Work Sans";
-	font-weight: 600;
-	font-style: SemiBold;
-	font-size: 67px;
-	leading-trim: NONE;
-	line-height: 110.00000000000001%;
-	letter-spacing: 0%;
-	vertical-align: middle;
-	text-transform: capitalize;
-	color: #ffffff;
-}
-
-.hea-text p {
-	font-family: "Work Sans";
-	font-weight: 400;
-	font-style: Regular;
-	font-size: 22px;
-	leading-trim: NONE;
-	line-height: 160%;
-	letter-spacing: 0%;
-	text-transform: capitalize;
-	margin-top: 20px;
-	color: #ffffff;
-}
-/* header */
-
-/* mrcards */
-/* #mrcards {
-	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(340px, 3fr));
-	gap: 30px;
-	margin-top: 60px;
-} */
-/* mrcards */
-
-/* Join */
-#join {
-	width: 1050px;
-	height: 430px;
-	background-color: #3b3b3b;
+#btns {
+	width: 500px;
+	height: 300px;
+	background: rgba(255, 255, 255, 0.15);
+	backdrop-filter: blur(15px);
+	-webkit-backdrop-filter: blur(15px);
 	border-radius: 20px;
-	margin: auto;
-	margin-top: 100px;
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	padding: 60px 60px;
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	padding: 30px;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+	margin-left: 500px;
 }
-
-input {
-	width: 325px;
-	height: 60px;
-	padding-top: 16px;
-	padding-bottom: 16px;
-	padding-left: 20px;
-	gap: 12px;
-	angle: 0 deg;
-	opacity: 1;
-	border-radius: 20px;
-	background-color: white;
-	margin-top: 39px;
-}
-
-/* Join */
-
-/* footer */
-
-.fr-text1,
-.fr-text2,
-.fr-text3 h4 {
-	font-family: "Space Mono";
-	font-weight: 700;
-	font-style: Bold;
-	font-size: 22px;
-	leading-trim: NONE;
-	line-height: 160%;
-	letter-spacing: 0%;
-	text-transform: capitalize;
-	color: white;
-}
-
-.fr-text2 p,
-.fr-text3 p {
-	font-family: "Space Mono";
-	font-weight: 400;
-	font-style: Regular;
-	font-size: 16px;
-	leading-trim: NONE;
-	line-height: 160%;
-	letter-spacing: 0%;
-	text-transform: capitalize;
-	color: #cccccc;
-	margin-top: 20px;
-}
-/* footer */

@@ -2,105 +2,83 @@
 @tailwind components;
 @tailwind utilities;
 
-* {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+.iph-1,
+.iph-2,
+.iph-3,
+.iph-5,
+.iph-6 {
+	width: 170px;
+	height: 145px;
+	angle: 0 deg;
+	opacity: 1;
+	border-radius: 4px;
+	border-width: 1px;
+	border: 1px solid #0000004d;
+	padding: 25px 57px;
 }
 
-body {
-	width: 100%;
-	background-color: #282828;
+.iph-4 {
+	width: 170px;
+	height: 145px;
+	angle: 0 deg;
+	opacity: 1;
+	border-radius: 4px;
+	border-width: 1px;
+	background-color: #db4444;
+	padding: 25px 57px;
 }
 
-/* navbar */
-button {
-	background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
-	border-radius: 10px;
-	font-family: Inter;
-	font-weight: 700;
-	font-style: Bold;
-	font-size: 18px;
-	leading-trim: NONE;
-	line-height: 140%;
-	letter-spacing: 2%;
+.iph-1:hover,
+.iph-2:hover,
+.iph-3:hover,
+.iph-4:hover,
+.iph-5:hover,
+.iph-6:hover {
+	background-color: #db4444;
+	transform: scale(0.95);
+	transition: transform 0.9s ease-in-out;
+	color: white;
 }
-/* navbar */
 
-/* header */
-header {
-	width: 100%;
-	height: 730px;
-	background-image: url("../public/image/hea-img.png");
+.new-1 {
+	width: 511px;
+	height: 561px;
+	background-image: url("../public/image/ps5-slim-goedkope-playstation_large 1.png");
 	background-size: cover;
-	background-position: center;
-	background-image: no-repeat;
-	padding-top: 100px;
+	background-repeat: no-repeat;
 }
 
-.header-text {
-	width: 718px;
-	height: 500px;
-	/* gap: 16px; */
-	/* angle: 0 deg; */
-	opacity: 1;
-	background: #ffffff26;
-	backdrop-filter: blur(-20px);
-	border-radius: 20px;
-	padding: 40px 40px;
-	margin-left: 200px;
-	/* padding-top: 100px; */
-}
-/* header */
-
-/* cards */
-.card-1,
-.card-2,
-.card-3,
-.card-4,
-.card-5 {
-	width: 400px;
-	height: 512px;
-	gap: 24px;
-	angle: 0 deg;
-	opacity: 1;
-	border-radius: 20px;
-	border-width: 1px;
-	border: 1px solid #ffffff80;
-	padding: 16px 16px;
-}
-/* cards */
-
-/* cards-2 */
-
-.cards1,
-.cards2,
-.cards3,
-.cards4,
-.cards5,
-.cards6 {
-	width: 402px;
-	height: 270px;
-	gap: 8px;
-	angle: 0 deg;
-	opacity: 1;
-	border-radius: 20px;
-	border-width: 1px;
-	border: 1px solid #ffffff80;
-	padding: 16px 16px;
+.car-1 {
+	width: 210px;
+	height: 222px;
+	background-image: url("../public/image/Frame 707.png");
 }
 
-/* cards-2 */
+.for-1 h4,
+.for-2 h4,
+.for-3 h4,
+.for-4 h4 {
+	font-family: Poppins;
+	font-weight: 500;
+	font-style: Medium;
+	font-size: 20px;
+	leading-trim: NONE;
+	line-height: 28px;
+	letter-spacing: 0%;
+	color: #fafafa;
+}
 
-.nawu-1 {
-	width: 189px;
-	height: 54px;
-	gap: 16px;
-	angle: 0 deg;
-	opacity: 1;
-	border-radius: 10px;
-	background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
-	display: flex;
-	justify-content: center;
-	align-items: center;
+.for-1 p,
+.for-2 p,
+.for-3 p,
+.for-4 p {
+	font-family: Poppins;
+	font-weight: 400;
+	font-style: Regular;
+	font-size: 14px;
+	leading-trim: NONE;
+	line-height: 21px;
+	letter-spacing: 0%;
+	color: #fafafa;
+	margin-top: 24px;
 }

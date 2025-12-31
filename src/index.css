@@ -2,83 +2,89 @@
 @tailwind components;
 @tailwind utilities;
 
-.iph-1,
-.iph-2,
-.iph-3,
-.iph-5,
-.iph-6 {
-	width: 170px;
-	height: 145px;
-	angle: 0 deg;
-	opacity: 1;
-	border-radius: 4px;
-	border-width: 1px;
-	border: 1px solid #0000004d;
-	padding: 25px 57px;
+body {
+	/* background-color: black; */
+	background: linear-gradient(135deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.05));
+	backdrop-filter: blur(15px);
 }
 
-.iph-4 {
-	width: 170px;
-	height: 145px;
-	angle: 0 deg;
-	opacity: 1;
-	border-radius: 4px;
-	border-width: 1px;
-	background-color: #db4444;
-	padding: 25px 57px;
+button {
+	padding: 15px 25px;
+	border: 0;
+	border-radius: 15px;
+	color: #212121;
+	z-index: 1;
+	background: #e8e8e8;
+	position: relative;
+	font-weight: 1000;
+	font-size: 17px;
+	-webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+	box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+	transition: all 250ms;
+	overflow: hidden;
 }
 
-.iph-1:hover,
-.iph-2:hover,
-.iph-3:hover,
-.iph-4:hover,
-.iph-5:hover,
-.iph-6:hover {
-	background-color: #db4444;
-	transform: scale(0.95);
-	transition: transform 0.9s ease-in-out;
-	color: white;
+button::before {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	height: 0;
+	width: 0;
+	border-radius: 15px;
+	background-color: #212121;
+	z-index: -1;
+	-webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+	box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+	transition: all 250ms;
 }
 
-.new-1 {
-	width: 511px;
-	height: 561px;
-	background-image: url("../public/image/ps5-slim-goedkope-playstation_large 1.png");
+button:hover {
+	color: #e8e8e8;
+}
+
+button:hover::before {
+	width: 100%;
+	top: 0;
+	left: 0;
+	height: 100%;
+}
+
+button:active {
+	transform: scale(80%);
+}
+.input {
+	border: none;
+	padding: 1rem;
+	border-radius: 1rem;
+	background: #e6e6e6;
+	box-shadow: 6px 6px 14px #cfcfcf, -6px -6px 14px #f2f2f2;
+	transition: 0.25s;
+}
+
+.input:focus {
+	outline: none;
+	box-shadow: inset 6px 6px 14px #cfcfcf, inset -6px -6px 14px #f2f2f2;
+}
+
+#detail {
+	background-image: url("../public/image/b.jpg");
+	background-position: center;
 	background-size: cover;
-	background-repeat: no-repeat;
 }
 
-.car-1 {
-	width: 210px;
-	height: 222px;
-	background-image: url("../public/image/Frame 707.png");
+#user {
+	background: rgba(255, 255, 255, 0.25); /* oq + shaffof */
+	backdrop-filter: blur(18px);
+	-webkit-backdrop-filter: blur(18px);
+
+	border-radius: 16px;
+	border: 1px solid rgba(255, 255, 255, 0.4);
+
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.2);
 }
 
-.for-1 h4,
-.for-2 h4,
-.for-3 h4,
-.for-4 h4 {
-	font-family: Poppins;
-	font-weight: 500;
-	font-style: Medium;
-	font-size: 20px;
-	leading-trim: NONE;
-	line-height: 28px;
-	letter-spacing: 0%;
-	color: #fafafa;
-}
-
-.for-1 p,
-.for-2 p,
-.for-3 p,
-.for-4 p {
-	font-family: Poppins;
-	font-weight: 400;
-	font-style: Regular;
-	font-size: 14px;
-	leading-trim: NONE;
-	line-height: 21px;
-	letter-spacing: 0%;
-	color: #fafafa;
-	margin-top: 24px;
+.inp-1 input {
+	width: 550px;
+	height: 130px;
 }

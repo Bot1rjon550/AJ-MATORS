@@ -2,89 +2,138 @@
 @tailwind components;
 @tailwind utilities;
 
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
 body {
-	/* background-color: black; */
-	background: linear-gradient(135deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.05));
-	backdrop-filter: blur(15px);
-}
-
-button {
-	padding: 15px 25px;
-	border: 0;
-	border-radius: 15px;
-	color: #212121;
-	z-index: 1;
-	background: #e8e8e8;
-	position: relative;
-	font-weight: 1000;
-	font-size: 17px;
-	-webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-	box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-	transition: all 250ms;
-	overflow: hidden;
-}
-
-button::before {
-	content: "";
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	height: 0;
-	width: 0;
-	border-radius: 15px;
-	background-color: #212121;
-	z-index: -1;
-	-webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-	box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-	transition: all 250ms;
-}
-
-button:hover {
-	color: #e8e8e8;
-}
-
-button:hover::before {
 	width: 100%;
-	top: 0;
-	left: 0;
-	height: 100%;
+	background-color: #000000;
 }
 
-button:active {
-	transform: scale(80%);
-}
-.input {
-	border: none;
-	padding: 1rem;
-	border-radius: 1rem;
-	background: #e6e6e6;
-	box-shadow: 6px 6px 14px #cfcfcf, -6px -6px 14px #f2f2f2;
-	transition: 0.25s;
-}
-
-.input:focus {
-	outline: none;
-	box-shadow: inset 6px 6px 14px #cfcfcf, inset -6px -6px 14px #f2f2f2;
-}
-
-#detail {
-	background-image: url("../public/image/b.jpg");
-	background-position: center;
+/* container */
+#container {
+	width: 100%;
+	height: 1131px;
+	background-image: url("../public//image/background.png");
 	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
 }
 
-#user {
-	background: rgba(255, 255, 255, 0.25); /* oq + shaffof */
-	backdrop-filter: blur(18px);
-	-webkit-backdrop-filter: blur(18px);
-
-	border-radius: 16px;
-	border: 1px solid rgba(255, 255, 255, 0.4);
-
-	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+.links {
+	display: flex;
+	align-items: center;
+	gap: 50px;
+	color: white;
 }
 
-.inp-1 input {
-	width: 550px;
-	height: 130px;
+a:hover {
+	color: #1400ff;
+}
+
+.links a {
+	font-family: "DM Sans";
+	font-weight: 500;
+	font-style: Medium;
+	font-size: 18px;
+	leading-trim: NONE;
+	line-height: 27.75px;
+	letter-spacing: 0%;
+	vertical-align: middle;
+	text-transform: capitalize;
+}
+
+.hea-text h1 {
+	font-family: "Orbitron", sans-serif;
+	font-weight: 900;
+	font-style: Bold;
+	font-size: 150px;
+	leading-trim: NONE;
+	line-height: 150px;
+	letter-spacing: 0%;
+	text-align: center;
+	vertical-align: middle;
+	background: linear-gradient(180deg, #ffffff 59.32%, #999999 77.76%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	text-fill-color: transparent;
+	margin-top: 157px;
+}
+/* container */
+
+@keyframes slide {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+.animate-slide {
+	animation: slide 20s linear infinite;
+}
+
+.animate-slide img {
+	height: 60px;
+	width: auto;
+	object-fit: contain;
+}
+
+/* Fair */
+#touch {
+	width: 1280px;
+	height: 900px;
+	background-color: #000312;
+	angle: 0 deg;
+	opacity: 1;
+	border-radius: 50px;
+	margin-left: 100px;
+	margin-top: 100px;
+}
+
+#header2 {
+	width: 1220px;
+	height: 301px;
+	angle: 0 deg;
+	opacity: 1;
+	background-image: url("../public/image/cars-page.png");
+	border-radius: 20px;
+	margin-left: 150px;
+	margin-top: 70px;
+}
+
+#header3 {
+	width: 1220px;
+	height: 301px;
+	angle: 0 deg;
+	opacity: 1;
+	background-image: url("../public/image/qizil.png");
+	border-radius: 20px;
+	margin-left: 150px;
+	margin-top: 70px;
+}
+
+#header4 {
+	width: 1220px;
+	height: 301px;
+	angle: 0 deg;
+	opacity: 1;
+	background-image: url("../public/image/sohil.png");
+	border-radius: 20px;
+	margin-left: 150px;
+	margin-top: 70px;
+}
+
+#vison {
+	width: 100%;
+	height: 738px;
+	background-image: url("../public/image/12.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
 }
